@@ -22,10 +22,10 @@ Olen tehnyt pieniä muutoksia alkuperäiseen teemaan eli räätälöinyt tästä
 
 
 # Teuvon SOMEt #
-Sosiaalisen median palveluissa olen pääasiassa Fediversumissa, eli 
-Mastodon: <a href="https://mementomori.social/@stedi" rel="me">https://mementomori.social/@stedi</a> 
-Pixelfed: <a href="https://pixl.fi/@stedi" rel="me">https://pixl.fi/@stedi</a> 
-Loops: <a href="https://loops.video/@stedi" rel="me">https://loops.video/@stedi</a> 
+Sosiaalisen median palveluissa olen löydettävissä ja seurattavissa pääasiassa Fediversumissa, eli 
+* Mastodon: <a href="https://mementomori.social/@stedi" rel="me">https://mementomori.social/@stedi</a> 
+* Pixelfed: <a href="https://pixl.fi/@stedi" rel="me">https://pixl.fi/@stedi</a> 
+* Loops: <a href="https://loops.video/@stedi" rel="me">https://loops.video/@stedi</a> 
 
 
 [¹]: Eleventy on staattisia webbisivuja generoiva ohjelmisto.
