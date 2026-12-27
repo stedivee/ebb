@@ -29,4 +29,4 @@ Tämä kolmikko yhdessä Ableton-ohjelmiston kanssa muodostavat melko saumattoma
 
 Nuo ohjainlaitteet soveltuvat myös mainiosti ilman tietokonetta toimiviin DAWless-juttuihin. LaunchPadissa on nelikanavainen 32-askelinen sekvensseri ja silloin se toimiikin aivoina, kun ei ole tietokoneen Ableton käytössä.
 
-Novationin laittteiden lisäksi olen säilyttänyt studiossa myös Arturian Keystep 37:n, muista näppiksistä olen nyt luopunut. Näillä mennään toistaiseksi.
+Novationin laitteiden lisäksi olen säilyttänyt studiossa myös Arturian Keystep 37:n, muista näppiksistä olen nyt luopunut. Näillä mennään toistaiseksi.
