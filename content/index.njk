@@ -7,7 +7,7 @@ const eleventyNavigation = {
 const numberOfLatestPostsToShow = 5;
 ---
 
-<h1>Tervetuloa Teuvon kotisivuille</h1>
+<h1>Tervetuloa Teuvo Väisäsen kotisivuille</h1>
 <p>Tämä sivusto on alkuvaihe WordPress-siirtymästä Eleventyyn. Kaikki on vielä sangen "vaiheessa".</p>
 
 {% set postsCount = collections.posts | length %}
@@ -20,7 +20,7 @@ const numberOfLatestPostsToShow = 5;
 
 {% set morePosts = postsCount - numberOfLatestPostsToShow %}
 {% if morePosts > 0 %}
-<p>Näitä vanhemmat {{ morePosts }} artikkelia{% if morePosts != 1 %}{% endif %} löytyvät <a href="blog.njk">blogin arkistolistauksesta</a>.</p>
+<p>Näitä kirjoituksia vanhemmat {{ morePosts }} artikkelia{% if morePosts != 1 %}{% endif %} löytyvät <a href="blog.njk">blogin arkistolistauksesta</a>.</p>
 {% endif %}
 
 {# List every content page in the project #}
