@@ -12,7 +12,7 @@ eleventyNavigation:
 ---
 # Tietoja #
 
-![Teuvo kuvaraameissa](/content/tietoja/images/Teuvo-raameissa-600x600.jpg) 
+<img src="images/Teuvo-raameissa-600x600.jpg" alt="Teuvo kuvaraameissa">
 
 Hei, olen Teuvo Väisänen. 
 
