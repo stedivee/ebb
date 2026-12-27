@@ -12,15 +12,16 @@ eleventyNavigation:
 ---
 # Tietoja #
 
+<br>
 <img src="images/Teuvo-raameissa-600x600.jpg" alt="Teuvo kuvaraameissa">
 
 Hei, olen Teuvo Väisänen. 
 
-Tämä sivusto on jatkumoa blogilleni, joka oli WordPressillä rakennettuna aina vuodesta 2004 lähtien. Tämä sivusto on sen sijaan rakennettu Eleventyllä [¹] käyttäen Eleventyn "virallista" base blog aloitusteemaa [²]. Webbipalvelin tarjoilee siis vain puhtaita HTML-sivuja ilman taustalla pyörivää tietokantaa jne. Kevyttä ja nopsaa.
+Tämä sivusto on jatkumoa blogilleni, joka oli WordPressillä rakennettuna aina vuodesta 2004 lähtien syksyyn 2026 asti. Tämä sivusto on sen sijaan rakennettu Eleventyllä [¹] käyttäen Eleventyn "virallista" base blog aloitusteemaa [²]. Webbipalvelin tarjoilee siis vain puhtaita HTML-sivuja ilman taustalla pyörivää tietokantaa jne. Kevyttä ja nopsaa. Vanha WordPress-sivuston sisältö on valtaosin siirretty uuteen järjestelmään.
 
 Sivusto on hostattuna statichost.eu [³] -palvelussa, jonne se julkaistaan ohjelmallisesti Githubista.
 
-Olen tehnyt pieniä muutoksia alkuperäiseen teemaan eli räätälöinyt tästä enempi omani. Tämä työ (ja opettelu) on vielä kesken.
+Olen tehnyt pieniä muutoksia alkuperäiseen baseblogin teemaan eli räätälöinyt tämän enempi omakseni. Tämä työ (ja opettelu) on vielä paljon kesken.
 
 
 # Teuvon SOMEt #
