@@ -12,7 +12,7 @@ eleventyNavigation:
 ---
 # Tietoja #
 
-![Teuvo raameissa](/content/tietoja/images/Teuvo-raameissa-600x600.jpg) 
+![Teuvo kuvaraameissa](/content/tietoja/images/Teuvo-raameissa-600x600.jpg) 
 
 Hei, olen Teuvo Väisänen. 
 
