@@ -3,7 +3,7 @@ title: Kotistudio kuosiin
 description: ""
 date: 2026-12-27T13:38:20.588Z
 preview: ""
-draft: true
+draft: false
 tags:
     - Novation
     - Ableton
