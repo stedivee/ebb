@@ -21,7 +21,7 @@ Tämä sivusto on jatkumoa blogilleni, joka oli WordPressillä rakennettuna aina
 
 Sivusto on hostattuna statichost.eu [³] -palvelussa, jonne se julkaistaan ohjelmallisesti Githubista.
 
-Olen tehnyt pieniä muutoksia alkuperäiseen baseblogin teemaan eli räätälöinyt tämän enempi omakseni. Tämä työ (ja opettelu) on vielä paljon kesken.
+Olen tehnyt pieniä muutoksia alkuperäiseen base blogin teemaan eli räätälöinyt tämän enempi omakseni. Tämä työ (ja opettelu) on vielä paljon kesken.
 
 
 # Teuvon SOMEt #
